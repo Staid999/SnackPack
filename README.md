@@ -3,7 +3,7 @@
 
 A food and drink storage pouch for SPT 5.0, with a camo retexture of the S I C C pouch.
 
-![Snack Pack preview render](docs/preview.png)
+
 
 ## Features
 
