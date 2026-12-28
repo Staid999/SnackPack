@@ -1,0 +1,12 @@
+{
+  "manifest": [
+    {
+      "key": "assets/content/items/containers/snackpack/snackpack_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    }
+  ]
+}
